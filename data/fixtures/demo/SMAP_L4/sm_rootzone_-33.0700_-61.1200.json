@@ -2,56 +2,56 @@
   "cell_lat": -33.08198165893555,
   "cell_lon": -61.104774475097656,
   "dataset": "SMAP_L4",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "ease2_col": 1273,
   "ease2_row": 1255,
   "granules": [
     {
-      "granule": "SMAP_L4_SM_gph_20261227T013000_Vv8013_001.h5_u9loH5HD",
-      "sm_rootzone": 0.2935,
-      "start": "2026-12-27T00:00:00.000Z"
+      "granule": "SMAP_L4_SM_gph_20261228T013000_Vv8013_001.h5_u9loH5HD",
+      "sm_rootzone": 0.2824,
+      "start": "2026-12-28T00:00:00.000Z"
     },
     {
-      "granule": "SMAP_L4_SM_gph_20261227T043000_Vv8013_001.h5_u9loH5HD",
-      "sm_rootzone": 0.2924,
-      "start": "2026-12-27T03:00:00.000Z"
+      "granule": "SMAP_L4_SM_gph_20261228T043000_Vv8013_001.h5_u9loH5HD",
+      "sm_rootzone": 0.2817,
+      "start": "2026-12-28T03:00:00.000Z"
     },
     {
-      "granule": "SMAP_L4_SM_gph_20261227T073000_Vv8013_001.h5_u9loH5HD",
-      "sm_rootzone": 0.2913,
-      "start": "2026-12-27T06:00:00.000Z"
+      "granule": "SMAP_L4_SM_gph_20261228T073000_Vv8013_001.h5_u9loH5HD",
+      "sm_rootzone": 0.2811,
+      "start": "2026-12-28T06:00:00.000Z"
     },
     {
-      "granule": "SMAP_L4_SM_gph_20261227T103000_Vv8013_001.h5_u9loH5HD",
-      "sm_rootzone": 0.2923,
-      "start": "2026-12-27T09:00:00.000Z"
+      "granule": "SMAP_L4_SM_gph_20261228T103000_Vv8013_001.h5_u9loH5HD",
+      "sm_rootzone": 0.2804,
+      "start": "2026-12-28T09:00:00.000Z"
     },
     {
-      "granule": "SMAP_L4_SM_gph_20261227T133000_Vv8013_001.h5_u9loH5HD",
-      "sm_rootzone": 0.2904,
-      "start": "2026-12-27T12:00:00.000Z"
+      "granule": "SMAP_L4_SM_gph_20261228T133000_Vv8013_001.h5_u9loH5HD",
+      "sm_rootzone": 0.2792,
+      "start": "2026-12-28T12:00:00.000Z"
     },
     {
-      "granule": "SMAP_L4_SM_gph_20261227T163000_Vv8013_001.h5_u9loH5HD",
-      "sm_rootzone": 0.2875,
-      "start": "2026-12-27T15:00:00.000Z"
+      "granule": "SMAP_L4_SM_gph_20261228T163000_Vv8013_001.h5_u9loH5HD",
+      "sm_rootzone": 0.2769,
+      "start": "2026-12-28T15:00:00.000Z"
     },
     {
-      "granule": "SMAP_L4_SM_gph_20261227T193000_Vv8013_001.h5_u9loH5HD",
-      "sm_rootzone": 0.2847,
-      "start": "2026-12-27T18:00:00.000Z"
+      "granule": "SMAP_L4_SM_gph_20261228T193000_Vv8013_001.h5_u9loH5HD",
+      "sm_rootzone": 0.2747,
+      "start": "2026-12-28T18:00:00.000Z"
     },
     {
-      "granule": "SMAP_L4_SM_gph_20261227T223000_Vv8013_001.h5_u9loH5HD",
-      "sm_rootzone": 0.2832,
-      "start": "2026-12-27T21:00:00.000Z"
+      "granule": "SMAP_L4_SM_gph_20261228T223000_Vv8013_001.h5_u9loH5HD",
+      "sm_rootzone": 0.2733,
+      "start": "2026-12-28T21:00:00.000Z"
     }
   ],
   "lat": -33.07,
   "lon": -61.12,
   "short_name": "SPL4SMGP",
-  "sm_rootzone_daily_mean": 0.2894,
-  "sm_rootzone_pctl_daily_mean": 82.7,
+  "sm_rootzone_daily_mean": 0.2787,
+  "sm_rootzone_pctl_daily_mean": 76.4,
   "unit": "m3/m3",
   "variable": "sm_rootzone"
 }
